@@ -36,7 +36,7 @@ path = "src/lib.rs"
 apk-plugin-runner = { git = "https://github.com/LikeDotAudio/APK.plugin.SDK", tag = "sdk-v2.5" }
 apkaudio-contracts = { git = "https://github.com/LikeDotAudio/APK.plugin.SDK", tag = "sdk-v2.5" }
 apkaudio-wireless-wwb = { path = "importer" }
-apkaudio-wireless-kernel = { git = "https://github.com/LikeDotAudio/APK.softapp.DATATYPE.wireless.CSV", rev = "235ab6df3eaf8cad3d8b5a01bbc01cb9aa0806bb", features = ["worker"] }
+apkaudio-wireless-kernel = { git = "https://github.com/LikeDotAudio/APK.softapp.DATATYPE.wireless.CSV", rev = "5f5ccd535a2a048c0286f2b5ef68392a26251647", features = ["worker"] }
 serde_json = "1"
 
 [dev-dependencies]
